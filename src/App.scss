@@ -1,0 +1,13 @@
+@use "./assets/variables" as *;
+.Header{
+    padding:$bigSpace;
+}
+.Form{
+    padding:$bigSpace;
+
+    &-fieldSet{
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        margin-bottom:$space;
+    }
+}

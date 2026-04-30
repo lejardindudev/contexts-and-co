@@ -1,0 +1,12 @@
+.Header {
+  padding: 1.6em;
+}
+
+.Form {
+  padding: 1.6em;
+}
+.Form-fieldSet {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 1em;
+}/*# sourceMappingURL=App.css.map */

@@ -1,0 +1,9 @@
+@use "../../assets/variables" as *;
+/*
+  Styles for Hello component
+*/
+.Hello{
+  background-color:red;
+  padding:$xBigSpace;
+  margin-top:$space;
+}
