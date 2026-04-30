@@ -28,15 +28,19 @@ L’objectif est de mieux comprendre les problèmes de re-render, de référence
 ## Fonctionnalités
 
 ### useContext
+
 Gestion d’un thème global (dark / light) partagé dans l’application.
 
 ### useRef
+
 Navigation automatique entre les champs du formulaire CB.
 
 ### useMemo
+
 Optimisation d’un calcul coûteux avec heavyCalculation().
 
 ### useCallback
+
 Stabilisation d’une fonction passée à un composant enfant.
 
 ---
@@ -50,16 +54,35 @@ Stabilisation d’une fonction passée à un composant enfant.
 
 ---
 
-## Installation
+## 🚀 Lancement du projet
+
+### Avec Docker (recommandé)
+
+#### Windows:
 
 ```bash
-git clone <url-du-repo>
-cd <nom-du-projet>
-npm install
-npm run dev
+git clone <repo>
+cd <repo>
+docker compose -f docker-compose.windows.yml up
 ```
 
+#### Linux:
+
+```bash
+git clone <repo>
+cd <repo>
+docker compose -f docker-compose.windows.yml up
+```
+
+👉 Accès : http://localhost:5173
+
 ---
+
+### 📖 Installation détaillée
+
+Voir la documentation complète :
+
+👉 [docs/deploy.md](docs/deploy.md)
 
 ## Points d’attention
 
